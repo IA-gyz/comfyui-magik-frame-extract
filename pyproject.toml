@@ -6,7 +6,7 @@ authors = [{name = "IA-gyz"}]
 license = {text = "MIT"}
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = ["av>=12.0.0"]
 
 [project.urls]
 Repository = "https://github.com/IA-gyz/comfyui-magik-frame-extract"

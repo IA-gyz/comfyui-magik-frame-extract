@@ -4,8 +4,8 @@ Extract one video frame as a standard ComfyUI IMAGE.
 
 ## Install
 
-1. Extract `Magik_Frame_Extract` into `ComfyUI/custom_nodes/`.
-2. Using your ComfyUI Python environment, run `python -m pip install -r custom_nodes/Magik_Frame_Extract/requirements.txt`.
+1. Extract `comfyui-magik-frame-extract` into `ComfyUI/custom_nodes/`.
+2. Using your ComfyUI Python environment, run `python -m pip install -r custom_nodes/comfyui-magik-frame-extract/requirements.txt`.
 3. Restart ComfyUI. Find **Magik Frame Extract** under **Magik/Video**.
 
 ## Inputs
